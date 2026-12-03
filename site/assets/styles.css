@@ -335,3 +335,6 @@ th{background:#f5f8fa}
 @media(max-width:700px){.examples-list,.resource-links{grid-template-columns:1fr}.examples-list article{padding:22px}.resource-roadmap{padding:18px}}
 
 .related-reading{border-top:1px solid var(--rule);margin:27px 0 13px;padding:17px 0}.related-reading>strong{font-size:.85rem;color:var(--ink)}.related-reading p{font-size:.85rem!important;margin:7px 0}.related-reading a{font-weight:750;color:var(--accent-dark)}
+
+.article-diagram { margin-inline: 0; }
+.article-diagram > img { display: block; max-width: 100%; height: auto; }
