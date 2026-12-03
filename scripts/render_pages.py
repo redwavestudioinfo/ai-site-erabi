@@ -93,6 +93,56 @@ editing_guide=(ROOT/'data'/'articles'/'edit-after-publish.html').read_text(encod
     page('AIホームページは公開後に修正できる？Wix・Jimdo・ロリポップを比較｜AIサイト選び',
          'AIで作ったホームページは公開後に修正できる？Wix・Jimdo・ロリポップ！AIホームページの編集方法を公式ガイドで比較。文章や写真の変更と、公式デモへのリンクも紹介。',
          editing_guide,active='guide.html'),encoding='utf-8')
+launch_checklist=(ROOT/'data'/'articles'/'launch-checklist.html').read_text(encoding='utf-8')
+(SITE/'articles/launch-checklist.html').write_text(
+    page('AIホームページ公開前の確認チェックリスト｜AIサイト選び',
+         'AIで作ったホームページを公開する前の確認項目を整理。スマホ表示、連絡先や料金の正確性、問い合わせフォームの送信テスト、ドメインと更新設定、無料プランの広告表示まで。',
+         launch_checklist,active='guide.html'),encoding='utf-8')
+first_month=(ROOT/'data'/'articles'/'first-month.html').read_text(encoding='utf-8')
+(SITE/'articles/first-month.html').write_text(
+    page('ホームページ公開後の最初の30日で確認すること｜AIサイト選び',
+         '小さな店舗や個人事業のホームページを公開した後の30日で確認したいこと。表示チェック、問い合わせ導線、営業情報の更新、検索への登録確認を公式情報から整理。',
+         first_month,active='guide.html'),encoding='utf-8')
+work_environment=(ROOT/'data'/'articles'/'work-environment.html').read_text(encoding='utf-8')
+(SITE/'articles/work-environment.html').write_text(
+    page('ホームページ作成・更新の作業環境を整える｜AIサイト選び',
+         'ホームページの作成や更新を続けるための作業環境の整え方。モニターの位置、照明、姿勢、休憩の取り方など、疲れにくくする一般的な工夫を厚生労働省のガイドラインも参照して整理。',
+         work_environment,active='guide.html'),encoding='utf-8')
+photo_basics=(ROOT/'data'/'articles'/'photo-basics.html').read_text(encoding='utf-8')
+(SITE/'articles/photo-basics.html').write_text(
+    page('お店・事務所の写真をスマートフォンで撮る基本｜AIサイト選び',
+         'ホームページに載せる店舗や事務所の写真をスマートフォンで撮る基本。光の使い方、背景の整理、水平の取り方、掲載前の確認ポイントを公式の撮影ガイドも参照して整理。',
+         photo_basics,active='guide.html'),encoding='utf-8')
+inquiry_flow=(ROOT/'data'/'articles'/'inquiry-flow.html').read_text(encoding='utf-8')
+(SITE/'articles/inquiry-flow.html').write_text(
+    page('問い合わせフォームの設置と返信の基本フロー｜AIサイト選び',
+         'ホームページに問い合わせフォームを設置するときの項目設計、自動返信、返信までの流れ、個人情報の扱いの基本を、公式ヘルプをもとに整理します。',
+         inquiry_flow,active='guide.html'),encoding='utf-8')
+seo_basics=(ROOT/'data'/'articles'/'seo-basics.html').read_text(encoding='utf-8')
+(SITE/'articles/seo-basics.html').write_text(
+    page('ホームページを検索で見つけてもらうための基本設定｜AIサイト選び',
+         '作ったホームページを検索で見つけてもらうための基本設定。タイトルと説明文、店舗情報の統一、Search Consoleへの登録をGoogle公式ガイドから整理。',
+         seo_basics,active='guide.html'),encoding='utf-8')
+analytics_basics=(ROOT/'data'/'articles'/'analytics-basics.html').read_text(encoding='utf-8')
+(SITE/'articles/analytics-basics.html').write_text(
+    page('無料で使えるアクセス解析の見方｜AIサイト選び',
+         'GoogleアナリティクスとSearch Consoleの違いと、最初に確認したい数字の見方を公式ヘルプから整理。無料で使える範囲と、数字を見るときの注意点も紹介。',
+         analytics_basics,active='guide.html'),encoding='utf-8')
+backup_handover=(ROOT/'data'/'articles'/'backup-handover.html').read_text(encoding='utf-8')
+(SITE/'articles/backup-handover.html').write_text(
+    page('サイトデータのバックアップと担当者への引き継ぎ｜AIサイト選び',
+         'ホームページの原稿や写真のバックアップ、アカウントとドメイン管理の引き継ぎ方法を整理。担当者が変わるときに困らないための確認リスト。',
+         backup_handover,active='guide.html'),encoding='utf-8')
+security_basics=(ROOT/'data'/'articles'/'security-basics.html').read_text(encoding='utf-8')
+(SITE/'articles/security-basics.html').write_text(
+    page('ホームページ運営の安全対策｜パスワード管理と二段階認証｜AIサイト選び',
+         'ホームページ運営で押さえたい安全対策の基本。パスワードの使い回しを避ける、二段階認証を使う、管理アカウントの扱いを公的機関の情報から整理。',
+         security_basics,active='guide.html'),encoding='utf-8')
+learning_resources=(ROOT/'data'/'articles'/'learning-resources.html').read_text(encoding='utf-8')
+(SITE/'articles/learning-resources.html').write_text(
+    page('ホームページ運営をもっと学ぶための情報源の探し方｜AIサイト選び',
+         'ホームページ運営を学びたい人向けに、公式ヘルプや公的機関の資料の探し方、書籍を選ぶときの確認ポイントを整理。情報の新しさと出典の見分け方も紹介。',
+         learning_resources,active='guide.html'),encoding='utf-8')
 
 about=heading('ABOUT','このサイトの運営方針','「AIで簡単に作れる」の先にある、運用・費用・移行条件まで整理することを目指します。')+'''
 <section class="wrap section article"><h2>サイトについて</h2><p>AIサイト選びは、AIでホームページを作りたい初心者向けに、サービス選択に必要な条件を公式情報から整理する独立した情報サイトです。運営名義は「AIサイト選び編集部」（仮称）です。現在は試験公開中です。</p>
