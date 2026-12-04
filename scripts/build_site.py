@@ -37,9 +37,8 @@ def main():
             raise ValueError('CONTACT_URL must be a full https:// URL')
         about=DEST/'about.html'
         contents=about.read_text(encoding='utf-8')
-        contents=contents.replace('<p>正式な問い合わせ窓口は公開前に設定します。現在の配布版には連絡先がないため、公開前の最終チェック項目として残しています。</p>',
-            f'<p>お問い合わせは <a href="{html_escape(contact,quote=True)}" target="_blank" rel="noopener noreferrer">こちらの窓口</a> からご連絡ください。</p>')
-        contents=contents.replace('<div class="notice">正式公開前に運営者の連絡窓口を追加してください。個人情報や事業名は許可なく記載しません。</div>','')
+        contents=contents.replace('<!-- configured-contact -->',
+            f'<h2>運営への連絡</h2><p><a href="{html_escape(contact,quote=True)}" target="_blank" rel="noopener noreferrer">問い合わせ窓口</a></p>')
         about.write_text(contents,encoding='utf-8')
     url=os.environ.get('SITE_URL','https://ai-site-erabi.pages.dev').strip().rstrip('/')
     if url:
