@@ -35,6 +35,35 @@ class ProjectTest(unittest.TestCase):
             self.assertEqual(page.count(approved_pixel),1)
             self.assertIn('PR・広告',page)
             self.assertIn('rel="nofollow"',page)
+    def test_bounty_links_are_scoped_and_disclosed(self):
+        prime = 'https://link.amazon/B04g156gp'
+        audible = 'https://link.amazon/B00OgyJ9n'
+        rel = 'rel="nofollow sponsored noopener noreferrer"'
+        home = (ROOT/'site'/'index.html').read_text(encoding='utf-8')
+        start = home.index('id="amazon-bounty"')
+        end = home.index('</section>', start)
+        block = home[start:end]
+        self.assertLess(home.index('id="articles"'), start)
+        self.assertIn('お得に始める', block)
+        self.assertIn('PR・広告（Amazonアソシエイト）', block)
+        self.assertIn('無料体験の対象・適用条件は、リンク先の表示', block)
+        for url in (prime, audible):
+            self.assertEqual(home.count(url), 1)
+            self.assertIn(f'href="{url}" target="_blank" {rel}', block)
+
+        article = (ROOT/'site'/'articles'/'learning-resources.html').read_text(encoding='utf-8')
+        note = article[article.rindex('<p class="aside">'):article.index('</main>')]
+        self.assertIn('PR・広告（Amazonアソシエイト）', note)
+        self.assertIn(f'href="{audible}" target="_blank" {rel}', note)
+        self.assertIn('無料体験の対象・適用条件は、リンク先の表示', note)
+        for path in (ROOT/'site').rglob('*.html'):
+            relative = path.relative_to(ROOT/'site').as_posix()
+            html = path.read_text(encoding='utf-8')
+            self.assertEqual(html.count(prime), int(relative == 'index.html'))
+            self.assertEqual(html.count(audible), int(relative in ('index.html', 'articles/learning-resources.html')))
+        about = (ROOT/'site'/'about.html').read_text(encoding='utf-8')
+        self.assertIn('Amazonのアソシエイトとして、AIサイト選びは適格販売により収入を得ています。', about)
+
     def test_v3_home_editorial_navigation_and_seo(self):
         html=(ROOT/'site'/'index.html').read_text(encoding='utf-8')
         for required in ('id="comparison"','id="services"','id="chooser"','id="articles"',
