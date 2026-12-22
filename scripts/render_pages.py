@@ -143,6 +143,11 @@ learning_resources=(ROOT/'data'/'articles'/'learning-resources.html').read_text(
     page('ホームページ運営をもっと学ぶための情報源の探し方｜AIサイト選び',
          'ホームページ運営を学びたい人向けに、公式ヘルプや公的機関の資料の探し方、書籍を選ぶときの確認ポイントを整理。情報の新しさと出典の見分け方も紹介。',
          learning_resources,active='guide.html'),encoding='utf-8')
+accessibility_basics=(ROOT/'data'/'articles'/'accessibility-basics.html').read_text(encoding='utf-8')
+(SITE/'articles/accessibility-basics.html').write_text(
+    page('誰にでも読みやすいホームページにする基本｜アクセシビリティ入門｜AIサイト選び',
+         'ホームページのアクセシビリティの基本を、デジタル庁のガイドブックとWCAG解説から整理。代替テキスト、文字と背景のコントラスト、リンク文言、見出しの順番など公開前の確認ポイントを紹介。',
+         accessibility_basics,active='guide.html'),encoding='utf-8')
 
 about=heading('ABOUT','このサイトの運営方針','「AIで簡単に作れる」の先にある、運用・費用・移行条件まで整理することを目指します。')+'''
 <section class="wrap section article"><h2>サイトについて</h2><p>AIサイト選びは、AIでホームページを作りたい初心者向けに、サービス選択に必要な条件を公式情報から整理する独立した情報サイトです。</p>

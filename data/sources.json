@@ -42,6 +42,18 @@
     "topic": "AI生成・手動編集・画面操作"
   },
   {
+    "id": "digital_a11y",
+    "title": "デジタル庁 ウェブアクセシビリティ導入ガイドブック",
+    "url": "https://www.digital.go.jp/resources/introduction-to-web-accessibility-guidebook",
+    "topic": "アクセシビリティの考え方、JIS X 8341-3、スマートフォン対応"
+  },
+  {
+    "id": "waic_wcag",
+    "title": "WAIC WCAG 2.0 解説書",
+    "url": "https://waic.jp/translations/WD-UNDERSTANDING-WCAG20-20100128/complete.html",
+    "topic": "代替テキスト、非テキストコンテンツの扱い"
+  },
+  {
     "id": "jimdo_howto",
     "title": "Jimdo AIビルダー公式ハウツー",
     "url": "https://portal-jp.jimdo.com/how-to-use-aibuilder01",
