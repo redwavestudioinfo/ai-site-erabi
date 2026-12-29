@@ -1,72 +1,79 @@
 {
   "lolipop_product": {
     "url": "https://lolipop.jp/ai/homepage/",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
-    "state": "changed",
+    "state": "unchanged",
     "sha256": "fff1f9fa1524cd9b89fd8c9fa962e29a53f920e70bb4637c785547cdca910033"
   },
   "lolipop_affiliate": {
     "url": "https://lolipop.jp/ai/homepage/affiliate/",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "ba80da10fe1f4a5f2183b05d45d817548d43db471ebc2e8f6b4bfa45ffb46895"
   },
   "wix_ai": {
     "url": "https://ja.wix.com/blog/2026/09/how-to-use-wix-ai-website-builder",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
-    "state": "changed",
+    "state": "unchanged",
     "sha256": "68b3af818b7f670ded0fc7b2d0c7189481f0e3af87e81f1ee1377eec8d9be7e2"
   },
   "jimdo_home": {
     "url": "https://www.jimdo.com/jp/",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "92efe310e9af01eb3438b2905251175fa9510f764d9641438c2184de4606adc3"
   },
   "jimdo_prices": {
     "url": "https://www.jimdo.com/jp/pricing/",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "6c0de91e366d2cded5c86bcaadb851d75ff93d5eec707e754f7861cee6c11685"
   },
   "wix_domain": {
     "url": "https://ja.wix.com/blog/2026/10/wix-domain-cost",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
-    "state": "changed",
+    "state": "unchanged",
     "sha256": "9010048d0df567645e0cfe57575a4eb632acdb6433034b9a41f6a70bf13df82f"
   },
   "wix_harmony": {
     "url": "https://ja.wix.com/blog/2026/09/how-to-use-wix-harmony",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
-    "state": "changed",
+    "state": "unchanged",
     "sha256": "4ab6641576113c97e8fd6abcc1584ea1a0e9b531ddcb2ff79c804a50ecbc1d4c"
   },
   "digital_a11y": {
     "url": "https://www.digital.go.jp/resources/introduction-to-web-accessibility-guidebook",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "67b77f0df189b06ac865b159c1fef601d86eeeeb81214713c6beca838ce9d3fd"
   },
   "waic_wcag": {
     "url": "https://waic.jp/translations/WD-UNDERSTANDING-WCAG20-20100128/complete.html",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "e7a35ad347ea3c309059fd547f6bc61c7f9778fc2ac78ca8795ed68bfcaa56c4"
   },
   "jimdo_howto": {
     "url": "https://portal-jp.jimdo.com/how-to-use-aibuilder01",
-    "checked_at": "2026-12-28T01:38:01+00:00",
+    "checked_at": "2026-12-29T01:29:41+00:00",
     "http_status": 200,
     "state": "unchanged",
     "sha256": "81f477f82d2e00d5e5811eb051aed5ba5a181541d0b5fa58bcf04764f195e4fe"
+  },
+  "caa_tokushoho_mailorder": {
+    "url": "https://www.no-trouble.caa.go.jp/what/mailorder/",
+    "checked_at": "2026-12-29T01:29:41+00:00",
+    "http_status": 200,
+    "state": "baseline",
+    "sha256": "65479cd95df2fd5d0fb46cfb308893ccf776b1a143a6e7051a40baea08a8a66b"
   }
 }
