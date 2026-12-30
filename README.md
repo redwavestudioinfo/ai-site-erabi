@@ -6,7 +6,7 @@
 
 ## 運用状況（2026-11-22 確認）
 
-- 公開URL: https://ai-site-erabi.pages.dev/ （Cloudflare Pages）
+- 公開URL: https://ai-site-erabi.com/ （Cloudflare Pages、独自ドメイン。2026-12-30取得・接続。旧URL https://ai-site-erabi.pages.dev/ も表示可）
 - サイトのトップページは Google Search Console でインデックス登録済み（ユーザー画面で確認）。サイトマップのGoogleによる読込成功は未確認。
 - A8.net「ロリポップ！AIホームページ」素材001を公式発行コードでトップ・比較ページに掲載。PR表記あり。実売上は未確認。
 - GitHub Actions: Test static site の最新実行成功。
@@ -45,7 +45,7 @@
 - `SITE_URL`は本番URLを既定値として使用し、サイトマップ・canonical・robots.txtを生成（他の公開先では環境変数で上書き）
 
 ## 0円のための重要ルール
-- 有料API・有料プラン・独自ドメインは**契約しない**。Cloudflareの`*.pages.dev`を使う。
+- 有料API・有料プランは**契約しない**。（独自ドメイン ai-site-erabi.com のみ、2026-12-30にユーザー判断で取得済み：Cloudflare Registrar $11.17/年、自動更新オン）
 - Geminiを使う場合、**有料課金を紐付けない無料枠のAI Studio APIキー**のみを使う。キー未設定なら処理を停止。
 - AI記事は未検証のまま**自動公開しない**。新記事の生成は公開の保証ではない。
 - 未承認広告の計測URLを勝手に作らない。利用中の広告リンクはA8.net発行済みの素材ID001のみ。
@@ -70,7 +70,7 @@
 4. Build command は `python scripts/build_site.py`。
 5. Build output directory は `dist`。
 6. 初回デプロイで `https://＜プロジェクト名＞.pages.dev` の公開URLが発行される。
-7. `SITE_URL` の既定値は `https://ai-site-erabi.pages.dev`。別ドメインへ移す場合だけ環境変数で変更する。
+7. `SITE_URL` の既定値は `https://ai-site-erabi.com`（2026-12-30に独自ドメインへ移行）。別ドメインへ移す場合だけ環境変数で変更する。
 8. 問い合わせ窓口は未設定。正式な連絡先（個人情報を不用意に公開しない窓口）を決めたら `CONTACT_URL` で設定する。
 9. 実際のサイトを開き、スマートフォン表示とすべてのリンクを確認。
 

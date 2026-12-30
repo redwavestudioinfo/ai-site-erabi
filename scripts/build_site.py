@@ -40,11 +40,11 @@ def main():
         contents=contents.replace('<!-- configured-contact -->',
             f'<h2>運営への連絡</h2><p><a href="{html_escape(contact,quote=True)}" target="_blank" rel="noopener noreferrer">問い合わせ窓口</a></p>')
         about.write_text(contents,encoding='utf-8')
-    url=os.environ.get('SITE_URL','https://ai-site-erabi.pages.dev').strip().rstrip('/')
+    url=os.environ.get('SITE_URL','https://ai-site-erabi.com').strip().rstrip('/')
     if url:
         parsed=urlparse(url)
         if parsed.scheme!='https' or not parsed.netloc or parsed.path not in ('','/'):
-            raise ValueError('SITE_URL must look like https://example.pages.dev')
+            raise ValueError('SITE_URL must look like https://example.com')
         for p in DEST.rglob('*.html'):
             if p.name=='404.html':continue
             canonical=url+public_path(p)

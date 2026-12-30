@@ -338,5 +338,9 @@ th{background:#f5f8fa}
 
 .related-reading{border-top:1px solid var(--rule);margin:27px 0 13px;padding:17px 0}.related-reading>strong{font-size:.85rem;color:var(--ink)}.related-reading p{font-size:.85rem!important;margin:7px 0}.related-reading a{font-weight:750;color:var(--accent-dark)}
 
-.article-diagram { margin-inline: 0; }
-.article-diagram > img { display: block; max-width: 100%; height: auto; }
+/* V3.2 / readability pass (2026-12-30; design review with ChatGPT):
+   article body was 14px — raise to 16px/2.02 for tired eyes;
+   comparison table keeps its row labels visible while scrolling sideways. */
+.article p,.article li{font-size:16px;line-height:2.02}
+.feature-table th[scope="row"]{position:sticky;left:0;background:#fff;box-shadow:1px 0 0 var(--rule);z-index:1;min-width:118px}
+@media(max-width:700px){.cover-lead{font-size:14px}}
